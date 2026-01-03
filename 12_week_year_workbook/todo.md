@@ -1,0 +1,59 @@
+# 12 Week Year Workbook - Project TODO
+
+## Core Features
+- [x] User authentication with personal workbook data persistence
+- [x] Vision and goal setting interface (1-3 SMART goals with lead/lag indicators)
+- [x] 12-week plan creation with weekly tactics and targets
+- [x] Weekly scorecard for tracking daily execution of lead indicators
+- [x] Automatic execution score calculation (85% target threshold)
+- [x] Performance block scheduler (Strategic, Buffer, Breakout blocks)
+- [x] Weekly review and reflection journal with adjustments tracking
+- [x] Mid-cycle review (Week 6) and final review (Week 13) workflows
+- [x] Progress dashboard with execution score trends and goal completion status
+- [x] Progress bar comparing user performance against others for motivation
+- [x] Pre-cycle checklist to ensure readiness before starting a cycle
+
+## Engagement Features
+- [x] Quotes from the book throughout the experience
+- [x] Daily in-context flashcards to reinforce habits
+- [x] Time reminders for users to choose when to update content
+- [x] Checklists for users to confirm completion % done or not
+
+## Technical Setup
+- [x] Database schema design and migration
+- [x] Backend tRPC procedures for all features
+- [x] Frontend pages and components
+- [x] Elegant styling with dark theme
+- [x] Unit tests for critical functionality
+
+## New Features (Phase 2)
+- [x] Onboarding intro/overview for new users
+- [x] Email/push notification delivery for reminders
+- [x] PDF export for scorecards and cycle reviews
+- [x] Accountability partner sharing feature
+- [x] WAM (Weekly Accountability Meeting) scheduling
+- [x] Partner invitation system with sharing settings
+
+## Bug Fixes
+- [x] Fix vision.get query returning undefined instead of null
+- [x] Add "Designed by Hiturn Media" to footer
+- [x] Add Hiturn Media clickable link to footer
+- [x] Add Hiturn Media logo to footer
+- [x] Add Hiturn Media credit to dashboard sidebar footer
+- [x] Fix reminder.get query returning undefined instead of null
+- [x] Fix onboarding modal mobile responsiveness - Next button cut off on mobile
+
+## Help System (Phase 3)
+- [x] Add help button to access onboarding guide anytime
+- [x] Create contextual help for each screen
+- [x] Allow users to replay intro from help menu
+
+## First-Visit Tooltips (Phase 4)
+- [x] Create tooltip tour system component
+- [x] Add tooltips to Dashboard page
+- [x] Add tooltips to Goals page
+- [x] Add tooltips to Scorecard page
+- [x] Add tooltips to Performance Blocks page
+- [x] Add tooltips to Weekly Review page
+- [x] Store visited pages in localStorage to show tooltips only once
+- [x] Convert all text to British English spelling
